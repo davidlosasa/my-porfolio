@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="David Okumadi Losasa - Data Analyst | SQL, Python, Power BI, Tableau">
+    <meta name="theme-color" content="#0f0f0f">
+    <title>David Okumadi Losasa - Data Analyst</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preload" as="font" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" crossorigin>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <div class="logo">
+                    <span class="logo-symbol">📊</span>
+                    <span class="logo-text">David Okumadi</span>
+                </div>
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="nav-links">
+                    <a href="#home" class="nav-link active">Home</a>
+                    <a href="#projects" class="nav-link">Projects</a>
+                    <a href="#skills" class="nav-link">Skills</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                    <button class="theme-toggle" aria-label="Toggle dark mode" title="Dark Mode">
+                        <span class="sun">☀️</span>
+                        <span class="moon">🌙</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+```
+<!-- Main Content Container -->
+<main id="app">
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Data Analyst <span class="gradient-text">Passionate</span>
+                </h1>
+                <p class="hero-subtitle">
+                    I transform complex data into actionable insights to optimize strategic decisions. Expert in SQL, Python, Power BI, and Tableau.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">See My Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-card">
+                    <div class="code-snippet">
+                        <div class="code-line"><span class="code-keyword">SELECT</span> <span class="code-variable">insights</span></div>
+                        <div class="code-line"><span class="code-keyword">FROM</span> <span class="code-string">data</span></div>
+                        <div class="code-line"><span class="code-keyword">WHERE</span> <span class="code-variable">impact</span> > <span class="code-string">0</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <p class="section-subtitle">Data analyses that delivered concrete results</p>
+            
+            <div class="projects-grid" id="projectsGrid">
+                <button class="btn-see-details" onclick="openProjectDetail(${project.id})">
+                  See Details
+                  <span class="btn-icon">→</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+            <p class="section-subtitle">Technologies and methodologies I master</p>
+            
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Programming Languages</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">SQL</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 95%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 88%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Advanced Excel</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 92%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Visualization Tools</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Power BI</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Tableau</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Matplotlib & Seaborn</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 82%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category">
+                    <h3 class="skill-category-title">Analytical Skills</h3>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <span class="skill-name">Data Cleaning & Preparation</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 93%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Statistical Analysis</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 86%;"></div></div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Machine Learning</span>
+                            <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Passionate About Data and Its Potential</h3>
+                    <p>
+                        I combine strong skills in SQL, Python, Power BI, and Excel with a rigorous, results-oriented approach. Graduated in Computer Science from the University of Kinshasa, I gained practical expertise through academic and professional projects, especially in finance and banking.
+                    </p>
+                    <p>
+                        My experience includes designing and implementing interactive dashboards for monitoring monetary operations, analyzing loan data, and visualizing financial trends to support decision-making.
+                    </p>
+                    
+                    <h4>Certifications</h4>
+                    <ul class="certifications-list">
+                        <li>Google Data Analytics Certificate</li>
+                        <li>Machine Learning with Python</li>
+                        <li>AI for Everyone</li>
+                        <li>Modern Excel for Data Analysis</li>
+                    </ul>
+
+                    <h4>Languages</h4>
+                    <p>🇫🇷 French (Native) | 🇬🇧 English (Fluent)</p>
+                </div>
+                
+                <div class="about-highlights">
+                    <div class="highlight-card">
+                        <div class="highlight-number">10+</div>
+                        <div class="highlight-label">Analytics Projects</div>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-number">4</div>
+                        <div class="highlight-label">Certifications</div>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-number">3+</div>
+                        <div class="highlight-label">Years of Experience</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Let's Work Together</h2>
+            <p class="section-subtitle">Feel free to reach out to discuss an opportunity or project</p>
+            
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send</button>
+            </form>
+
+            <div class="contact-info">
+                <p class="contact-email">📧 <a href="mailto:losasadavid52@gmail.com">losasadavid52@gmail.com</a></p>
+                <p class="contact-phone">📱 +243 819 002 695 | +243 823 095 922</p>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com" target="_blank" class="social-link" aria-label="GitHub">GitHub Icon</a>
+                <a href="https://linkedin.com" target="_blank" class="social-link" aria-label="LinkedIn">LinkedIn Icon</a>
+                <a href="https://twitter.com" target="_blank" class="social-link" aria-label="Twitter">Twitter Icon</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Detail Modal -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close">&times;</button>
+            <div id="projectDetail"></div>
+        </div>
+    </div>
+</main>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <p>&copy; 2025 David Okumadi Losasa. All rights reserved.</p>
+        <p class="footer-credit">Portfolio created with HTML, CSS, and Vanilla JavaScript</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+```
+
+</body>
+</html>

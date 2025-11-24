@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tous les projets de David Okumadi Losasa - Analyste de Données">
+    <meta name="theme-color" content="#0f0f0f">
+    <title>Tous mes Projets - David Okumadi Losasa</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="navbar-content">
+                <a href="index.html" class="logo">
+                    <span class="logo-symbol">📊</span>
+                    <span class="logo-text">David Okumadi</span>
+                </a>
+                <button class="menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <div class="nav-links">
+                    <a href="index.html#accueil" class="nav-link">Accueil</a>
+                    <a href="projects.html" class="nav-link active">Projets</a>
+                    <a href="index.html#competences" class="nav-link">Compétences</a>
+                    <a href="index.html#apropos" class="nav-link">À propos</a>
+                    <a href="index.html#contact" class="nav-link">Contact</a>
+                    <button class="theme-toggle" aria-label="Toggle dark mode" title="Mode sombre">
+                        <span class="sun">☀️</span>
+                        <span class="moon">🌙</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="app">
+        <!-- Projects Section -->
+        <section class="projects" style="padding-top: 140px;">
+            <div class="container">
+                <h1 class="section-title" style="margin-bottom: 1rem;">Tous mes Projets</h1>
+                <p class="section-subtitle">Découvrez l'ensemble de mes projets analytiques et réalisations</p>
+                
+                <div class="projects-grid-full" id="projectsGridFull">
+                    <!-- Projects will be inserted here by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Project Detail Modal -->
+        <div id="projectModal" class="modal">
+            <div class="modal-content">
+                <button class="modal-close" aria-label="Close">&times;</button>
+                <div id="projectDetail"></div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 David Okumadi Losasa. Tous droits réservés.</p>
+            <p class="footer-credit">Portfolio créé avec HTML, CSS et JavaScript Vanilla</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Override the default project grid with full grid for projects page
+        document.addEventListener('DOMContentLoaded', () => {
+            const projectsGridFull = document.getElementById('projectsGridFull');
+            if (projectsGridFull && typeof projects !== 'undefined') {
+                projectsGridFull.innerHTML = projects
+                    .map(
+                        (project) => `
+                    <div class="project-card" data-project-id="${project.id}">
+                        <div class="project-image" style="background: ${project.image};"></div>
+                        <div class="project-content">
+                            <span class="project-category">${project.category}</span>
+                            <h3 class="project-title">${project.title}</h3>
+                            <p class="project-description">
+                                ${project.description}
+                            </p>
+                            <div class="project-tags">
+                                ${project.tags.map((tag) => `<span class="tag">${tag}</span>`).join("")}
+                            </div>
+                            <button class="btn-see-details" onclick="openProjectDetail(${project.id})">
+                                Voir les détails
+                                <span class="btn-icon">→</span>
+                            </button>
+                        </div>
+                    </div>
+                `,
+                    )
+                    .join("");
+            }
+        });
+    </script>
+</body>
+</html>
